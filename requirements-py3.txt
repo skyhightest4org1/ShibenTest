@@ -90,7 +90,7 @@ pyasn1==0.4.8
 pyasn1-modules==0.2.8
 pycparser==2.19
 pycrypto==2.6.1
-pycryptodome==3.9.8
+pycryptodome==3.19.1
 pyee==13.0.1
 Pygments==2.5.2
 PyJWT==1.7.1
