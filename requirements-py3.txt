@@ -39,7 +39,7 @@ greenlet==3.2.5
 happybase==1.2.0
 hdfs==2.5.8
 html5lib==1.0.1
-httplib2==0.17.0
+httplib2==0.32.0
 idna==3.14
 importlib-metadata==2.0.0
 importlib-resources==5.0.7
